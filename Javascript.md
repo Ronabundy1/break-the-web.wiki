@@ -10,3 +10,16 @@ Bij het uitschakelen van JavaScript op de website van Sportcentrum Pleizier, mer
 
 - **bepaalde functionaliteiten zoals videos**. Klikbare elementen die afhankelijk zijn van JavaScript-functionaliteit reageerden niet meer op interacties.
 
+Hier is de Video van de Homescreen met js
+
+En nu zonder js
+
+
+
+## Sollutions
+
+
+
+
+
+
