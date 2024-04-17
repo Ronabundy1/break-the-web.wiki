@@ -12,6 +12,12 @@ Ik opende de website sportcentrumpleizier.nl in Google Chrome en heb mijn in mij
  **Geen Plaatjes:**
 * De foto's van de Logo, fitnessapparatuur, groepslessen en de sportschoolactivteiten  waren natuurlijk niet meer te zien. Het was moeilijk om te zien hoe alles eruitziet als je de images uitschakelt
 
+<img width="1099" alt="Schermafbeelding 2024-04-17 121033 afbeelding removed 1 " src="https://github.com/Ronabundy1/break-the-web/assets/118179932/74013450-05a0-456e-b2ab-66bfd132a959">
+
+<img width="1120" alt="Schermafbeelding 2024-04-17 121257 image removed 1 " src="https://github.com/Ronabundy1/break-the-web/assets/118179932/6bec49f0-c85a-4f57-8e35-051dccc0d3e2">
+
+
+
 **Rare Indeling:**
 * Zonder plaatjes leek de pagina minder mooi en niet zo goed geordend.
 
