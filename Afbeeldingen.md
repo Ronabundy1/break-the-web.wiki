@@ -6,6 +6,7 @@ ik heb test gedaan op de website https://sportcentrumpleizier.nl/ om te kijken w
 
 Ik opende de website sportcentrumpleizier.nl in Google Chrome en heb mijn in mijn browsers settings de plaatjes uit te gedaan. Daarna heb ik de pagina vernieuwd om te zien hoe het eruit zou zien zonder plaatjes(images).
 
+
 ## Wat Ik Heb Gemerkt
 
  **Geen Plaatjes:**
@@ -13,7 +14,6 @@ Ik opende de website sportcentrumpleizier.nl in Google Chrome en heb mijn in mij
 
 **Rare Indeling:**
 * Zonder plaatjes leek de pagina minder mooi en niet zo goed geordend.
-
 
 
 ## Hoe Dit Kan Worden Opgelost
