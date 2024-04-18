@@ -23,8 +23,10 @@ En nu zonder js
 https://www.loom.com/share/aff564f40d1e46be938fd98ab4fb1238?sid=d1982449-4296-4f1d-b309-2e55c3f79380
 
 
-
 ## Sollutions
+   * Navigatie en menus kunnen worden opgelost door gebruik te maken van css
+*    Gebruik CSS-transities en -animaties als alternatief voor JavaScript-gebaseerde animaties
+*    eerst gebruik maken van de basisfunctionaliteit en daarna het uiterlijk (js)
 
 
 
