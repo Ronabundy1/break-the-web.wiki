@@ -5,6 +5,7 @@ Ik heb een performance test gedaan op https://sportcentrumpleizier.nl/ met exten
 ****Desktop** ( met extensies)**
 <img width="1115" alt="Performance test" src="https://github.com/Ronabundy1/break-the-web/assets/118179932/9f32c261-ae60-415b-80c2-be33f3646116">
 
+**wat heb ik opgemerkt:**
 wat er is gebleken is dat bepaalde problemen zijn op gekomen in in de uitvoering van de lighthouse test:
 Chrome extensie hebben een negatieve invloed op de laattijd van de browser
 
