@@ -8,7 +8,7 @@ Bij het uitschakelen van JavaScript op de website van Sportcentrum Pleizier, mer
 
 - **Navigatie en Menu's**: Het hoofdmenu functioneerde niet meer zoals verwacht. Normaal gesproken zou het menu uitklappen bij het bewegen van de muis eroverheen, maar nu gebeurde er niets bij interactie met het menu.
 
-- **Formulieren**: Het verzenden van formulieren was problematisch omdat validatie en interactieve feedback ontbraken. Foutmeldingen of bevestigingsberichten verschenen  na het indienen van een formulier.
+- **Formulieren**: Het versturen van de fomulier was lastig omdat er geen directe reactie was. Foutmeldingenkwam pas na het versturen van het formulier tevoorschijn.
 
 - **Animaties**: effecten werkten niet meer, De slider op de homepagina was nu helemaal niet te zien
 
