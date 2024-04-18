@@ -16,7 +16,11 @@ Bij het uitschakelen van JavaScript op de website van Sportcentrum Pleizier, mer
 
 Hier is de Video van de Homescreen met js
 
+https://www.loom.com/share/6d95943a321540ce8df8737ee62434c4?sid=8278d82d-abf9-47e7-b7d2-4f6675f2b39f
+
 En nu zonder js
+
+https://www.loom.com/share/aff564f40d1e46be938fd98ab4fb1238?sid=d1982449-4296-4f1d-b309-2e55c3f79380
 
 
 
